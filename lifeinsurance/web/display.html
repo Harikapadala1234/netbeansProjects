@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); /* 3 columns of equal width */
+            gap: 20px; /* space between columns */
+        }
+
+        .form-block {
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 8px;
+            background-color: #f9f9f9;
+        }
+
+        .mandatory {
+            color: red;
+        }
+
+        .form-block input, .form-block select, .form-block textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+
+        .form-block textarea {
+            resize: vertical;
+        }
+
+        .form-block label {
+            font-weight: bold;
+        }
+
+        .submit-btn {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .submit-btn:hover {
+            background-color: #45a049;
+        }
+
+        .back-btn {
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .back-btn input {
+            padding: 10px 20px;
+            background-color: #f44336;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .back-btn input:hover {
+            background-color: #d32f2f;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>DISPLAY DATA</h1>
+    
+    <form action="display.jsp" method="post">
+        <div class="container">
+            <!-- First Column -->
+            <div class="form-block">
+                <label for="firstname">First Name <span class="mandatory">*</span>:</label><br>
+                <input type="text" id="firstname" name="firstname" required><br><br>
+
+                <label for="lastname">Last Name <span class="mandatory">*</span>:</label><br>
+                <input type="text" id="lastname" name="lastname" required><br><br>
+
+                <label for="gender">Gender <span class="mandatory">*</span>:</label><br>
+                <select id="gender" name="gender" required>
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                    <option value="Other">Other</option>
+                </select><br><br>
+
+                <label for="email">Email <span class="mandatory">*</span>:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="dob">Date of Birth:</label><br>
+                <input type="date" id="dob" name="dob"><br><br>
+            </div>
+
+            <!-- Second Column -->
+            <div class="form-block">
+                <label for="pob">Place of Birth:</label><br>
+                <input type="text" id="pob" name="pob"><br><br>
+
+                <label for="actno">Account Number:</label><br>
+                <input type="text" id="actno" name="actno"><br><br>
+
+                <label for="ifcs">IFSC Code:</label><br>
+                <input type="text" id="ifcs" name="ifcs"><br><br>
+
+                <label for="micr">MICR Code:</label><br>
+                <input type="text" id="micr" name="micr"><br><br>
+
+                <label for="bb">Branch Code:</label><br>
+                <input type="text" id="bb" name="bb"><br><br>
+            </div>
+
+            <!-- Third Column -->
+            <div class="form-block">
+                <label for="aano">Account Number (Alternate):</label><br>
+                <input type="text" id="aano" name="aano"><br><br>
+
+                <label for="pno">Passport Number:</label><br>
+                <input type="text" id="pno" name="pno"><br><br>
+
+                <label for="address">Address:</label><br>
+                <textarea id="address" name="address" rows="4"></textarea><br><br>
+            </div>
+        </div>
+
+        <input type="submit" value="Submit" class="submit-btn">
+    </form>
+
+    <div class="back-btn">
+        <form action="display.jsp">
+            <input type="submit" value="Back">
+        </form>
+    </div>
+</body>
+</html>

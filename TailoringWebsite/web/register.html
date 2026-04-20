@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailoring Login</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <header>
+   <div class="navbar">
+            <div class="logo">
+                <a href="index.html"> <img src="image/White Background.png" alt="my company name" style="max-width:80px;
+                 height:auto;
+                 border-radius:100%;" id="first"><b>VIMALA'S TAILORING</b></a>
+             </div>
+            <nav>
+                <ul id="MenuItems">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#services-made">services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                  <li>  <div class="dropdown">
+                        <a href="visit.html">Visit us  </a>
+                     <div class="dropdown-content">
+                         <a href="#men">Men</a>
+                         <a href="#ladies">Laddies</a>
+                     </div>
+                 </div> </li>
+                 <li><a href="aboutus.html">About</a></li>
+                 <li><a href="register.html">Job Register</a></li>
+                  <li><div class="dropdown">
+                        <span>Account</span>
+                    <div class="dropdown-content">
+                        <a href="login.html">Login</a>
+                        <a href="index.html">Sigup</a>
+                    </div>
+                </div>
+        </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+    <div class="containers" id="loginPage" >
+        <form action="jobapp">
+        <h2> Job Register Form</h2>
+      
+        <input type="text" class="input-field" placeholder="Username"><br>
+      
+        <input type="email" class="input-field" placeholder="Email"><br>
+        
+        <input type="tel" class="input-field" placeholder="PhoneNumber"><br>
+       
+        <input type="text" class="input-field" placeholder="Address"><br>
+   
+        <input type="text" class="input-field" placeholder="Year of Experience"><br>
+        <button class="btns" onclick="login()">submit Application</button>
+       </form>
+    </div>
+    </main>
+    <footer class="footer text-center">
+        <p>&copy; 2025 Tailor House. All Rights Reserved.</p>
+        <p>Contact us: (80) 783-367-3904</p>
+    </footer>
+    <script>
+        function login() {
+            alert("Login clicked");
+        }
+          function login() {
+            alert("Thanks for submit application");
+        }
+        
+    </script>
+</body>
+</html>
+
+

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar System Animation with Orbits</title>
+    <style>
+        /* Reset default margins and paddings */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Body setup */
+        body {
+            background-color: black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+            margin: 0;
+        }
+
+        /* Container for the solar system */
+        .solar-system {
+            position: relative;
+            width: 600px;
+            height: 600px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 2px solid white;
+            border-radius: 50%;
+            background-color: #1b1b1b;
+        }
+
+        /* Sun - center of the solar system with glowing effect */
+        .sun {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 80px;
+            height: 80px;
+            background-color: yellow;
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 10; /* Ensure sun is always on top */
+            box-shadow: 0 0 20px 5px yellow; /* Glowing effect */
+        }
+
+        /* Orbit lines */
+        .orbit-line {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            transform-origin: center;
+            z-index: 1;
+        }
+
+        /* Planet orbits animation */
+        @keyframes orbit {
+            0% {
+                transform: rotate(0deg);
+            }
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* Orbit sizes and animations */
+        .orbit {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform-origin: center;
+        }
+
+        .orbit-1 {
+            width: 100px;
+            height: 100px;
+            margin-top: -50px;
+            margin-left: -50px;
+            animation: orbit 6s linear infinite;
+        }
+
+        .orbit-2 {
+            width: 140px;
+            height: 140px;
+            margin-top: -70px;
+            margin-left: -70px;
+            animation: orbit 10s linear infinite;
+        }
+
+        .orbit-3 {
+            width: 180px;
+            height: 180px;
+            margin-top: -90px;
+            margin-left: -90px;
+            animation: orbit 12s linear infinite;
+        }
+
+        .orbit-4 {
+            width: 220px;
+            height: 220px;
+            margin-top: -110px;
+            margin-left: -110px;
+            animation: orbit 15s linear infinite;
+        }
+
+        .orbit-5 {
+            width: 260px;
+            height: 260px;
+            margin-top: -130px;
+            margin-left: -130px;
+            animation: orbit 18s linear infinite;
+        }
+
+        .orbit-6 {
+            width: 300px;
+            height: 300px;
+            margin-top: -150px;
+            margin-left: -150px;
+            animation: orbit 22s linear infinite;
+        }
+
+        .orbit-7 {
+            width: 340px;
+            height: 340px;
+            margin-top: -170px;
+            margin-left: -170px;
+            animation: orbit 25s linear infinite;
+        }
+
+        .orbit-8 {
+            width: 380px;
+            height: 380px;
+            margin-top: -190px;
+            margin-left: -190px;
+            animation: orbit 30s linear infinite;
+        }
+
+        .orbit-9 {
+            width: 420px;
+            height: 420px;
+            margin-top: -210px;
+            margin-left: -210px;
+            animation: orbit 35s linear infinite;
+        }
+
+        /* Planets styles */
+        .planet {
+            position: absolute;
+            border-radius: 50%;
+        }
+
+        .mercury { background-color: gray; width: 10px; height: 10px; }
+        .venus { background-color: lightyellow; width: 12px; height: 12px; }
+        .earth { background-color: blue; width: 14px; height: 14px; }
+        .mars { background-color: red; width: 16px; height: 16px; }
+        .jupiter { background-color: orange; width: 18px; height: 18px; }
+        .saturn { background-color: lightbrown; width: 20px; height: 20px; }
+        .uranus { background-color: lightblue; width: 22px; height: 22px; }
+        .neptune { background-color: darkblue; width: 24px; height: 24px; }
+        .pluto { background-color: pink; width: 26px; height: 26px; }
+    </style>
+</head>
+<body>
+    <div class="solar-system">
+        <!-- Sun -->
+        <div class="sun"></div>
+
+        <!-- Orbit lines -->
+        <div class="orbit-line orbit-1"></div>
+        <div class="orbit-line orbit-2"></div>
+        <div class="orbit-line orbit-3"></div>
+        <div class="orbit-line orbit-4"></div>
+        <div class="orbit-line orbit-5"></div>
+        <div class="orbit-line orbit-6"></div>
+        <div class="orbit-line orbit-7"></div>
+        <div class="orbit-line orbit-8"></div>
+        <div class="orbit-line orbit-9"></div>
+
+        <!-- Planets and their Orbits -->
+        <div class="orbit orbit-1">
+            <div class="planet mercury"></div>
+        </div>
+
+        <div class="orbit orbit-2">
+            <div class="planet venus"></div>
+        </div>
+
+        <div class="orbit orbit-3">
+            <div class="planet earth"></div>
+        </div>
+
+        <div class="orbit orbit-4">
+            <div class="planet mars"></div>
+        </div>
+
+        <div class="orbit orbit-5">
+            <div class="planet jupiter"></div>
+        </div>
+
+        <div class="orbit orbit-6">
+            <div class="planet saturn"></div>
+        </div>
+
+        <div class="orbit orbit-7">
+            <div class="planet uranus"></div>
+        </div>
+
+        <div class="orbit orbit-8">
+            <div class="planet neptune"></div>
+        </div>
+
+        <div class="orbit orbit-9">
+            <div class="planet pluto"></div>
+        </div>
+    </div>
+
+    <script>
+        window.onload = function() {
+            // Example: Change planet speed when clicked
+            const planets = document.querySelectorAll('.planet');
+            planets.forEach(planet => {
+                planet.addEventListener('click', () => {
+                    const randomSpeed = Math.floor(Math.random() * 10 + 6);  // Random speed between 6s and 15s
+                    planet.parentElement.style.animationDuration = ${randomSpeed}s;
+                });
+            });
+        }
+    </script>
+</body>
+</html>

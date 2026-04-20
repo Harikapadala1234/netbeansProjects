@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>All Products - Vimala | Ecommerce Website</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+
+  <div class="about">   
+    <div class="container">
+        <div class="navbar">
+            <div class="logo">
+                <a href="index.html"><img src="image/logo.jpg" alt="my company name" style="max-width:80px;
+                height:auto;
+                border-radius:100%;" id="first"></a>
+            </div>
+            <nav>
+                <ul id="MenuItems">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="product.html">Products</a></li>
+                    <li><a href="electronic page.html">Electronic</a></li>
+                    <li><a href="Clothes.html">Clothes</a></li>
+                    <li><a href="Glocires.html">Glocires</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="account.html">Account</a></li>
+                </ul>
+            </nav>
+           <a href="cart.html"><img src="image/cart (2).jpg" width="30px" height="30px"></a>
+            <img src="image/menu.png" class="menu-icon" onclick="menutoggle()">
+        </div>
+    </div>
+    
+    
+ <!---------------------single product details-->
+ <div class="heading1">
+    <h1>About Us</h1>
+    <p>Welcome to Vimala Store, your one-stop destination for premium quality products and an exceptional shopping experience.Our mission is to bring you of the best curated from around the world,right to Your doorstep.</p>
+   </div>
+ <div class="small-container single-product">
+    <div class="row">
+        <div class="col-2">
+            <img src="image/image2 (2).jpg" width="130%" height="290px" id="ProductImg">
+            <div class="small-img-row">
+                <div class="small-img-col">
+                </div> </div>
+            </div>
+        <div class="col-2">
+            <h2 align="center">Our Story</h2><br>
+            <p>Founded in [2024],vimala Store was born out of a passion for excellence and a desire to make high-Quality products accessible to everyone.Our Journey began with a small team of dedicated professionals who shared a common vision:to create an online market place that stands out for its quality,reliability and customer satisfaction.</p>
+            <a href="" class="read-more">Read More</a>
+</div>
+    </div>
+</div>
+<div class="heading">
+  <div>
+    <h2 align="center">What We Offer</h2><br>
+    <p>At Vimala Store,We offer a wide range of products,from fashion and beauty to home essentials and electronics.Each item in our catalog in carefull selected to meet our high standards of quality and craftsmanship.We belive in providing our customers with nothing but the best,ensuring that every purchase you make is a value addition to your life. </p>
+  </div>  <br>
+<div>
+    <h2 align="center">Our Commitment</h2><br>
+    <p>We are dedicated to providing a seamless shopping experience, from browsing our website to receiving your order. With secure payment options, fast shipping, and easy returns, shopping at Vimala store is both convenient and reliable. We continually strive to improve our services and welcome your feedback to help us serve you better.</p>
+</div><br>
+<div>
+    <h2 align="center">Join Us on Our Journey</h2><br>
+    <p>Thank you for choosing Vimala. We invite you to join our community and stay connected with us through our newsletter and social media channels. Discover the latest arrivals, exclusive offers, and exciting updates as we continue to grow and evolve.</p>
+</div><br>
+<div>
+    <h2 align="center">Contact Us</h2><br>
+    <p>Have questions or need assistance? Our friendly customer support team is here to help.<br>
+         Reach out to us at [phone no:918260126,email:padalaharika146@gmail.com], <br>
+         and we’ll be happy to assist you.
+        </p>
+</div>
+</div>
+
+</div>
+<!-----footer-->
+<div class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="footer-col-1">
+           <h3>Download Our App</h3>
+           <p>Download App for Android and ios mobile phone.</p>
+           <div class="app-logo">
+            <img src="image/" >
+            <img src="image/" >
+           </div>
+           </div>
+           <div class="footer-col-2">
+           <img src="image/logo.jpg" alt="my company name" style="max-width:80px;
+           height:auto;
+           border-radius:100%;" id="first">
+           <p>Our Purpose is to Sustainably make the Pleasure and benefits of sports Accessible to the Many.</p>
+           </div>
+           <div class="footer-col-3">
+           <h3>Useful Links</h3>
+          <ul>
+            <li>Coupons</li>
+            <li>Blog post</li>
+            <li>Return Policy</li>
+            <li>Join Affiliate</li>
+          </ul>
+           </div>
+           <div class="footer-col-4">
+            <h3>Follow us</h3>
+           <ul>
+             <li>Facebook</li>
+             <li>Twitter</li>
+             <li>Instagram</li>
+             <li>YouTube</li>
+           </ul>
+            </div>
+
+        </div>
+        <hr>
+        <p class="copyright">Copyright 2020-Easy Tutorials</p>
+    </div>
+</div>
+<!---------js for toggle menu-->
+<script>
+    var MenuItems=document.getElementById("MenuItems");
+    MenuItems.style.maxHeight="0px";
+    function menutoggle(){
+        if(MenuItems.style.maxHeight=="0px"){
+            MenuItems.style.maxHeight="200px";
+        }
+        else{
+            MenuItems.style.maxHeight="0px";
+        }
+    }
+</script>
+<!----------js for product gallery-->
+<script>
+    var ProductImg = document.getElementById("ProductImg");
+    var SmallImg = document.getElementsByClassName("SmallImg");
+    SmallImg[0].onclick = function()
+    {
+        ProductImg.src = SmallImg[0].src;  
+    }
+    SmallImg[1].onclick = function()
+    {
+        ProductImg.src = SmallImg[1].src;  
+    }
+    SmallImg[2].onclick = function()
+    {
+        ProductImg.src = SmallImg[2].src;  
+    }
+    SmallImg[3].onclick = function()
+    {
+        ProductImg.src = SmallImg[3].src;  
+    }
+</script>
+</body>
+</html>

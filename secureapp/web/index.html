@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/coin-slider.css" type="text/css"/>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #ece9e6, #ffffff);
+        }
+        .navbar {
+            background-color: #343a40 !important;
+        }
+        .navbar-brand {
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+        /* Hero Section Carousel */
+        .hero-carousel {
+            position: relative;
+            width: 100%;
+            height: 60vh;
+            overflow: hidden;
+        }
+        .hero-carousel .carousel-inner {
+            width: 100%;
+            height: 100%;
+        }
+        .hero-carousel .carousel-item {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            transition: opacity 1.5s ease-in-out;
+        }
+        .hero-carousel .carousel-item.active {
+            opacity: 1;
+            z-index: 1;
+        }
+        .hero-carousel .carousel-item:not(.active) {
+            opacity: 0;
+            z-index: 0;
+        }
+        .hero-content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            color: #fff;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        .content-section {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 50px 0;
+        }
+        .content-text {
+            width: 50%;
+            padding-right: 30px;
+        }
+        .content-carousel {
+            width: 50%;
+        }
+        .content-carousel .carousel-item img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            transition: transform 0.5s ease-in-out;
+        }
+        .content-carousel .carousel-item.active img {
+            transform: scale(1.1);
+        }
+        .footer {
+            background-color: #343a40;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">Secure Data Transfer</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto menu-items">
+                    <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Data Owner</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Proxy Server</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Cloud Server</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">End User</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section Background Image Slider -->
+    <div id="heroCarousel" class="carousel slide carousel-fade hero-carousel" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active" style="background-image: url('images/slide1.jpg');">
+                <div class="hero-content">
+                    <h1>Secure Data Transfer and Deletion in Cloud Computing</h1>
+                </div>
+            </div>
+            <div class="carousel-item" style="background-image: url('images/slide2.jpg');">
+                <div class="hero-content">
+                    <h1>Ensuring Privacy and Security for Users</h1>
+                </div>
+            </div>
+            <div class="carousel-item" style="background-image: url('images/slide3.jpg');">
+                <div class="hero-content">
+                    <h1>Advanced Encryption for Cloud Data</h1>
+                </div>
+            </div>
+            <div class="carousel-item" style="background-image: url('images/slide1.png');">
+                <div class="hero-content">
+                    <h1>Protecting Your Information with AI Technology</h1>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container content-section">
+        <div class="row align-items-center">
+            <div class="col-md-6 content-text">
+                <h2>About Our Service</h2>
+                <p>We provide secure data transfer and deletion solutions in cloud computing, ensuring privacy and safety for users worldwide. Our platform is designed to be efficient, reliable, and user-friendly.</p>
+            </div>
+            <div class="col-md-6 content-carousel">
+                <div id="imageCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="images/slide2.jpg" class="d-block w-100" alt="Info Image 1">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/slide3.jpg" class="d-block w-100" alt="Info Image 2">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/slide1.jpg" class="d-block w-100" alt="Info Image 2">
+                        </div>
+                    </div>
+                    <a class="carousel-control-prev" href="#imageCarousel" role="button" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    </a>
+                    <a class="carousel-control-next" href="#imageCarousel" role="button" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Secure Data Transfer. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

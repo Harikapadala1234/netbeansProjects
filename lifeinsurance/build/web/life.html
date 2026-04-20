@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIFE</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        .container {
+            width: 80%;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            margin-top: 50px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        .form-container {
+            display: flex;
+            justify-content: space-between;
+            gap: 30px;
+        }
+
+        .form-block {
+            width: 30%;
+            padding: 10px;
+        }
+
+        label {
+            font-weight: bold;
+            margin-bottom: 5px;
+            display: inline-block;
+        }
+
+        label span {
+            color: red; /* Red color for required asterisk */
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="date"],
+        input[type="number"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0 20px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+            padding: 15px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group select,
+        .form-group input[type="text"],
+        .form-group input[type="email"],
+        .form-group input[type="date"] {
+            width: 100%;
+            padding: 10px;
+        }
+
+        .form-group label {
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>LIFE INSURENCE</h2>
+        <form action="life.jsp" method="post">
+            
+            <div class="form-container">
+                <!-- Block 1 -->
+                <div class="form-block">
+                    <div class="form-group">
+                        <label for="firstname">First Name: <span>*</span></label>
+                        <input type="text" id="firstname" name="firstname" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="lastname">Last Name: <span>*</span></label>
+                        <input type="text" id="lastname" name="lastname" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="gender">Gender: <span>*</span></label>
+                        <select id="gender" name="gender" required>
+                            <option value="Male">Male</option>
+                            <option value="Female">Female</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email: <span>*</span></label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="dob">Date of Birth: <span>*</span></label>
+                        <input type="date" id="dob" name="dob" required>
+                    </div>
+                </div>
+
+                <!-- Block 2 -->
+                <div class="form-block">
+                    <div class="form-group">
+                        <label for="pob">Place of Birth: <span>*</span></label>
+                        <input type="text" id="pob" name="pob" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="actno">Account Number: <span>*</span></label>
+                        <input type="text" id="actno" name="actno" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="ifcs">IFSC Code: <span>*</span></label>
+                        <input type="text" id="ifcs" name="ifcs" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="micr">MICR Code: <span>*</span></label>
+                        <input type="text" id="micr" name="micr" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="bb">Branch Code: <span>*</span></label>
+                        <input type="text" id="bb" name="bb" required>
+                    </div>
+                </div>
+
+                <!-- Block 3 -->
+                <div class="form-block">
+                    <div class="form-group">
+                        <label for="aano">Aadhar Number: <span>*</span></label>
+                        <input type="text" id="aano" name="aano" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pno">Phone Number: <span>*</span></label>
+                        <input type="text" id="pno" name="pno" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">Address: <span>*</span></label>
+                        <textarea id="address" name="address" rows="4" required></textarea>
+                    </div>
+
+                    <input type="submit" value="Submit">
+                </div>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

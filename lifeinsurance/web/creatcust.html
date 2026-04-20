@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create New Customer</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 80%;
+            margin: 50px auto;
+            padding: 30px;
+            background-color: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+            font-size: 26px;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .form-block {
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .form-block label {
+            font-weight: bold;
+            display: block;
+            margin-top: 10px;
+        }
+
+        .form-block input[type="text"],
+        .form-block input[type="email"],
+        .form-block input[type="date"],
+        .form-block select,
+        .form-block textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            box-sizing: border-box;
+        }
+
+        .form-block textarea {
+            resize: vertical;
+        }
+
+        .form-block input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            font-size: 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .form-block input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+
+        .center-text {
+            text-align: center;
+        }
+
+        input::placeholder,
+        textarea::placeholder {
+            font-style: italic;
+            color: #aaa;
+        }
+
+        @media (max-width: 768px) {
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Create New Customer</h2>
+        <form action="createcust_db.jsp" method="post">
+
+            <div class="form-grid">
+
+                <!-- Block 1: Personal Information -->
+                <div class="form-block">
+                    <h3>Personal Information</h3>
+                    <label for="firstname">First Name:</label>
+                    <input type="text" id="firstname" name="firstname" placeholder="Enter your first name" required>
+
+                    <label for="lastname">Last Name:</label>
+                    <input type="text" id="lastname" name="lastname" placeholder="Enter your last name" required>
+
+                    <label for="gender">Gender:</label>
+                    <select id="gender" name="gender" required>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                        <option value="Other">Other</option>
+                    </select>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" id="dob" name="dob" required>
+                </div>
+
+                <!-- Block 2: Bank Information -->
+                <div class="form-block">
+                    <h3>Bank Information</h3>
+                    <label for="actno">Account Number:</label>
+                    <input type="text" id="actno" name="actno" placeholder="Enter your account number" required>
+
+                    <label for="ifcs">IFSC Code:</label>
+                    <input type="text" id="ifcs" name="ifcs" placeholder="Enter IFSC code" required>
+
+                    <label for="micr">MICR Code:</label>
+                    <input type="text" id="micr" name="micr" placeholder="Enter MICR code" required>
+
+                    <label for="bb">Branch Code:</label>
+                    <input type="text" id="bb" name="bb" placeholder="Enter Branch Code" required>
+                </div>
+
+                <!-- Block 3: Contact Information -->
+                <div class="form-block">
+                    <h3>Contact Information</h3>
+                    <label for="pob">Place of Birth:</label>
+                    <input type="text" id="pob" name="pob" placeholder="Enter your place of birth" required>
+
+                    <label for="aano">Aadhar Number:</label>
+                    <input type="text" id="aano" name="aano" placeholder="Enter your Aadhar Number" required>
+
+                    <label for="pno">Phone Number:</label>
+                    <input type="text" id="pno" name="pno" placeholder="Enter your phone number" required>
+
+                    <label for="address">Address:</label>
+                    <textarea id="address" name="address" rows="4" placeholder="Enter your address" required></textarea>
+
+                    <input type="submit" value="Submit">
+                </div>
+
+            </div>
+        </form>
+    </div>
+
+    <div class="center-text">
+        <p>By submitting the form, you agree to the terms and conditions.</p>
+    </div>
+
+</body>
+</html>
